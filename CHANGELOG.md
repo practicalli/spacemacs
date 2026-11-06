@@ -10,6 +10,7 @@
 ### Updated
 - build(zensical): 🔧 switch to zensical.toml configuration
 - docs(intro): ✏️ update navigation keys information
+- ci(docs): ⬆️ update uv to 10.3.3 release
 
 
 ## 2026-08-22
